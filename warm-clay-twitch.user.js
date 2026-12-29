@@ -2,6 +2,8 @@
 // @name         Warm Clay: Twitch
 // @namespace    warm-clay-twitch
 // @version      1.2.0
+// @updateURL    https://raw.githubusercontent.com/waniest-outriding5/css-warm-clay/main/warm-clay-twitch.user.js
+// @downloadURL  https://raw.githubusercontent.com/waniest-outriding5/css-warm-clay/main/warm-clay-twitch.user.js
 // @match        https://www.twitch.tv/*
 // @run-at       document-start
 // @grant        GM_addStyle

@@ -2,6 +2,8 @@
 // @name         Warm Clay: YouTube
 // @namespace    warm-clay-yt
 // @version      1.2.1
+// @updateURL    https://raw.githubusercontent.com/waniest-outriding5/css-warm-clay/main/warm-clay-yt.user.js
+// @downloadURL  https://raw.githubusercontent.com/waniest-outriding5/css-warm-clay/main/warm-clay-yt.user.js
 // @match        https://www.youtube.com/*
 // @run-at       document-start
 // @grant        GM_addStyle

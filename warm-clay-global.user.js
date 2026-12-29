@@ -2,6 +2,8 @@
 // @name         Warm Clay: решта сайтів
 // @namespace    warm-clay-global
 // @version      1.5.0
+// @updateURL    https://raw.githubusercontent.com/waniest-outriding5/css-warm-clay/main/warm-clay-global.user.js
+// @downloadURL  https://raw.githubusercontent.com/waniest-outriding5/css-warm-clay/main/warm-clay-global.user.js
 // @match        *://*/*
 // @exclude      *://*.youtube.com/*
 // @exclude      *://*.twitch.tv/*
